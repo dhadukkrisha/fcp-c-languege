@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include<conio.h>
+int main()
+{
+	int marks;
+	printf("enter marks");
+	scanf("%d",& marks);
+	if  (marks>=40)
+	{
+		 if (marks>=70)
+		 printf("pass-distiocrtion");
+		 else 
+		  printf("pass");
+	}
+	else
+	{
+		printf("fail");
+	}
+	return 0;
+	
+}
